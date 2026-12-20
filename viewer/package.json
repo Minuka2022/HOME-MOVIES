@@ -1,0 +1,1 @@
+{"name":"movies-viewer","private":true,"main":"main.cjs","scripts":{"start":"electron ."},"dependencies":{"electron":"45.8.2"}}
